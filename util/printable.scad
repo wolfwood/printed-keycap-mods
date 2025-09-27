@@ -63,7 +63,7 @@ use <debug.scad>;
 module _printable_choc(angle, surface_contact, surface_contact_stem, width, sculpt_compensate,
                   stem_width = 5.7, stem_thickness=1.05, stem_depth=1.1,
                   type, flip=false, trim=true, noop=false, debug=false) {
-  _printable(cuts = 2,
+  _printable(cuts = 4,
              angle = angle, surface_contact = surface_contact,
              surface_contact_stem = surface_contact_stem, width = width,
              sculpt_compensate = sculpt_compensate, stem_width = stem_width,
