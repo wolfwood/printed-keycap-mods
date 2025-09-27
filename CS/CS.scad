@@ -3,6 +3,7 @@ include <../settings.scad>;
 use <../util/printable.scad>;
 use <../util/key-table.scad>;
 use <../util/logic.scad>;
+use <../util/marks.scad>;
 
 use <CS-bindings/sculpted.scad>;
 use <CS-bindings/thumb.scad>;
@@ -105,15 +106,32 @@ function lookup_width(type) =
   assert(false, str("invalid ", profile, " key type: ", type));
 
 module printable(type, trim=true, reverse_sculpt=false, noop=false, flip) {
+  width = lookup_width(type);
+
+  should_flip = is_undef(flip) ? flip_key(type, key_table) : flip;
+  row = key_row(type, key_table);
+
   _printable_choc(angle = 55,
                   surface_contact = 1.5,
                   surface_contact_stem = 1,
-                  width = lookup_width(type),
+                  width = width,
                   sculpt_compensate = lookup_sculpt(type),
                   type = type,
-                  flip = is_undef(flip) ? flip_key(type, key_table) : flip,
+                  flip = should_flip,
                   trim = trim,
                   noop = noop)
+    id_marks(marks = row,
+             width = width/2 -(is_finger_key(type,key_table) ?
+                               row == 3 ?
+                               .9 :
+                               .9 : .4),
+             d = 0.5,
+             a=is_finger_key(type,key_table) ?
+             row == 3 ? 39 : 30 : 7,
+             z = 0.3,
+             left = !should_flip,
+             //debug=true,
+             noop = noop)
     children();
 }
 
