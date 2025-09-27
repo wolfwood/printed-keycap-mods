@@ -37,8 +37,11 @@ module DES(type="R3"){
 module DES_from_source(type="R3"){
   $fn=60;
 
-  base = base_key(type, key_table);
-  homing = is_homing_key(type, key_table);
+  _homing = is_homing_key(type, key_table);
+  _base = base_key(type, key_table);
+  homing = _homing && _base == "R3" ? false : _homing;
+  base = _homing && _base == "R3" ? "R3-homing" : _base;
+
 
   rotate([0,0, rotate_key(type, key_table) && !raw() ? 180 : 0])
     mirror([mirror_key(type, key_table) ? 1 : 0, 0, 0]) {
