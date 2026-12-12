@@ -1,6 +1,6 @@
 [submodule "LPX"]
 	path = includes/LPX
-	url = https://github.com/levpopov/LPX.git
+	url = https://codeberg.org/wolfwood/LPX.git
 [submodule "PseudoMakeMeKeyCapProfiles"]
 	path = includes/PseudoMakeMeKeyCapProfiles
 	url = https://github.com/wolfwood/PseudoMakeMeKeyCapProfiles.git
