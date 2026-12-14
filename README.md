@@ -108,16 +108,15 @@ You can also use stem offsets to change the amount of column stagger. For exampl
 ### LPX
 A Choc keycap that can support tighter spacing, as little as 16.5mm in X, 15.5 mm in Y.
 
-No unmodified keycap is generated. Use [the source *.stl* file](https://github.com/levpopov/LPX/blob/main/LPX.stl).
+No unmodified keycap is generated. Use [the source *.stl* file](https://codeberg.org/wolfwood/LPX/src/branch/main/LPX.stl).
 
 Since LPX is a symmetrical, non-sculpted profile, right now only two trackpoint-modded keycaps are generated, "near" and "far". Support for a homing key could be added.
 
-[LPX](https://github.com/levpopov/LPX) designed by @levpopov.
+[LPX](https://codeberg.org/wolfwood/LPX) designed by @levpopov.
 
 ### LPxMX
 A modified version of LPX for MX stems.
 
-<!-- [LPX](https://github.com/levpopov/LPX) designed by @levpopov. -->
 
 ### Chicago Steno
 A full set of choc keycaps including chording laterals and thumbs, suitable for standard 18 mm X, 17 mm Y choc spacing, can be rendered for printing.
